@@ -21,3 +21,5 @@ With my first noise maker in a tin can (an [Atari Punk Console](https://en.wikip
 * We have a can opener that leaves no sharp edges, and the lids, once removed, fit pretty well back on to the cans. So once the circuits are built, all the wires are run to the pots, switches, audio and CV jacks, and a nice thick ground wire (don't forget that!!!) I can slide the circuit into the can and wrap a strip of glue-saturated brown paper around the lid-end of the can with just a bit of paper over the lip where the lid is. I bend down that edge over the lip before the glue dries. I use Titebond II glue, which is very very strong, easy to clean up, grabs quickly, and shrinks as it dries. My completed modules are very sturdy. Only once has one popped open spontaneously.
 
 [[Modules in Juanito's Modular Synthesizer]]
+
+[[Why am I even building a synthesizer?]]
