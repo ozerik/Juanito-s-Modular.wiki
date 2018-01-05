@@ -29,3 +29,9 @@ Kester 63/37 rosin core 025 diameter solder
 The "63" means it's 63% lead, so wash your hands after handling it. High lead content is much easier to use than lead-free or low-lead solder.
 
 It has been a while since I used any other kind of solder, and my skills have improved with time, so perhaps one could get good results with the cheap stuff? I don't know.
+
+# Tips on Cleaning Tips
+
+I only clean my soldering iron tip if it gets super bad. Sometimes insulation will melt onto it, the wire you're using will be dirty from something, you need to melt a hole in plastic and your soldering iron is the closest tool that'll do it... 
+
+Wrinkled up brown paper will clean tips okay. When you shape the tip with pliers, it'll get clean. You can even brush off bits of stuff with your finger. If you move briskly, you won't get burned probably.
