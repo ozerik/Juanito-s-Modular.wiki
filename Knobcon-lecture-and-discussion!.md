@@ -6,6 +6,8 @@ Summary: an overview of aesthetics, description of wabi-sabi, the Japanese aesth
 
 There's quite a bit of material I didn't go over in the lecture -- sources, basic strategies, pitfalls, so jump to that section [here](https://github.com/ozerik/Juanito-s-Modular/wiki/_new#parts-buy-in-bulk).
 
+## [Here's the presentation I gave](https://ozerik.github.io/img0.html).
+
 ***
 
 # Yes! You too can build a sophisticated, radically personalized synthesizer with old pallets, paper bags and tin cans. Let your imagination — not your budget — be your limitation.
