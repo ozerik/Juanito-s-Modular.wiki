@@ -1,6 +1,6 @@
 # Knobcon 2018 Presentation!
 
-Follows on this page is the text of the document I used for my Knobcon lecture that I gave on September 9th, 2018, Sunday at noon.
+Here's the document I used for the lecture that I gave at Knobcon on September 9th, 2018.
 
 Summary: an overview of aesthetics, description of wabi-sabi, the Japanese aesthetic where aspects of beauty can include imperfection, unfinishedness, and impermanence. Then there's some explanations of how I arrived at my synthesizer building system and some strategies others can use.
 
