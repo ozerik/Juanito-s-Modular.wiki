@@ -2,8 +2,11 @@ Hmm, I don't understand Github. So here's my FV-1 schematic and Arduino code:
 
 
 I really like RBD's libraries, so you'll need to get the button and timer libraries.
+
 [Here's the RBD Button library](https://github.com/alextaujenis/RBD_Button).
+
 [Here's the RBD Timer library](https://github.com/alextaujenis/RBD_Timer).
+
 Of course [here's the LCD library](https://github.com/arduino-libraries/LiquidCrystal).
 
 The FV-1 chips aren't widely available, but you can get them over at Aliexpress. [Here's the store I bought four from and they work](https://www.aliexpress.com/item/2PCS-LOT-SPN1001-FV1-FV-1-SOP28-NEW/32870397988.html?spm=a2g0s.9042311.0.0.4ba44c4dN4fF9v).
