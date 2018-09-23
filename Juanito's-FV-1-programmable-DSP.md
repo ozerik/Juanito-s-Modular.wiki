@@ -2,13 +2,13 @@ Hmm, I don't understand Github. So here's my FV-1 schematic and Arduino code:
 
 
 I really like RBD's libraries, so you'll need to get the button and timer libraries.
-[url=https://github.com/alextaujenis/RBD_Button]Here's the RBD Button library[/url].
-[url=https://github.com/alextaujenis/RBD_Timer]Here's the RBD Timer library[/url].
-Of course [url=https://github.com/arduino-libraries/LiquidCrystal]here's the LCD library[/url]
+[Here's the RBD Button library](https://github.com/alextaujenis/RBD_Button).
+[Here's the RBD Timer library](https://github.com/alextaujenis/RBD_Timer).
+Of course [here's the LCD library](https://github.com/arduino-libraries/LiquidCrystal).
 
 I haven't figured out how to get custom programs to work from the external memory. I can write to the EEPROM, but none of the ways I get data on to the chip seems to be understood by the FV-1.
 
-[code]#include <LiquidCrystal_I2C.h>
+```#include <LiquidCrystal_I2C.h>
 #include <RBD_Button.h>
 #include <RBD_Timer.h>
 #include <Arduino.h>
@@ -178,5 +178,4 @@ void prog8andUp() {
   lcd.print(F("A       B      C"));
   lcd.setCursor(13, 0);
   lcd.print(progNum - 7);
-}
-[/code]
+}```
