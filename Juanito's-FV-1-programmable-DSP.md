@@ -1,4 +1,7 @@
-Hmm, I don't understand Github. So here's my FV-1 schematic and Arduino code:
+##Hmm, I don't understand Github. So here's my FV-1 schematic and Arduino code.
+
+[Here's the schematic. I wish I had a scanner nearby!](https://ibb.co/cwzwZ9)
+
 
 
 I really like RBD's libraries, so you'll need to get the button and timer libraries.
